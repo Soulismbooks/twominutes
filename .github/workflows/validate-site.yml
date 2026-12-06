@@ -10,6 +10,8 @@ on:
       - "posts/**"
       - "static/img/**"
       - ".github/workflows/validate-site.yml"
+      - "posts/**"
+      - "static/img/**"
 
 permissions:
   contents: read

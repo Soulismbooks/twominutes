@@ -11,6 +11,8 @@ on:
       - "posts/**"
       - "static/img/**"
       - ".github/workflows/rebuild-static-site.yml"
+      - "posts/**"
+      - "static/img/**"
 
 permissions:
   contents: write
