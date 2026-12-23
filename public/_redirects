@@ -1,5 +1,15 @@
 /feeds/posts/default /atom.xml 301
 /feeds/posts/summary /atom.xml 301
+/search/label/Personal%20Finance /label/personal-finance/ 301
+/search/label/Personal%20Finance/ /label/personal-finance/ 301
+/search/label/8th%20Pay%20Commission /label/8th-pay-commission/ 301
+/search/label/8th%20Pay%20Commission/ /label/8th-pay-commission/ 301
+/search/label/Salary%20Calculator /label/salary-calculator/ 301
+/search/label/Salary%20Calculator/ /label/salary-calculator/ 301
+/search/label/Basic%20Salary /label/basic-salary/ 301
+/search/label/Basic%20Salary/ /label/basic-salary/ 301
+/search/label/NPS /label/nps/ 301
+/search/label/NPS/ /label/nps/ 301
 /search/label/Gold%20and%20Silver /label/gold-and-silver/ 301
 /search/label/Gold%20and%20Silver/ /label/gold-and-silver/ 301
 /search/label/Gold%20Price%20Today /label/gold-price-today/ 301
@@ -10,8 +20,6 @@
 /search/label/Gold%20Investment/ /label/gold-investment/ 301
 /search/label/Silver%20Investment /label/silver-investment/ 301
 /search/label/Silver%20Investment/ /label/silver-investment/ 301
-/search/label/Personal%20Finance /label/personal-finance/ 301
-/search/label/Personal%20Finance/ /label/personal-finance/ 301
 /search/label/Market%20Update /label/market-update/ 301
 /search/label/Market%20Update/ /label/market-update/ 301
 /search/label/%E0%A4%B8%E0%A5%8B%E0%A4%A8%E0%A5%87%20%E0%A4%95%E0%A4%BE%20%E0%A4%AD%E0%A4%BE%E0%A4%B5 /label/सोने-का-भाव/ 301
