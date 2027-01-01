@@ -1,5 +1,17 @@
 /feeds/posts/default /atom.xml 301
 /feeds/posts/summary /atom.xml 301
+/search/label/%E0%A4%9C%E0%A5%80%E0%A4%B5%E0%A4%A8%E0%A4%B6%E0%A5%88%E0%A4%B2%E0%A5%80%20%E0%A4%94%E0%A4%B0%20%E0%A4%96%E0%A5%81%E0%A4%B6%E0%A5%80 /label/जीवनशैली-और-खुशी/ 301
+/search/label/%E0%A4%9C%E0%A5%80%E0%A4%B5%E0%A4%A8%E0%A4%B6%E0%A5%88%E0%A4%B2%E0%A5%80%20%E0%A4%94%E0%A4%B0%20%E0%A4%96%E0%A5%81%E0%A4%B6%E0%A5%80/ /label/जीवनशैली-और-खुशी/ 301
+/search/label/%E0%A4%A8%E0%A4%AF%E0%A4%BE%20%E0%A4%B8%E0%A4%BE%E0%A4%B2%202027 /label/नया-साल-2027/ 301
+/search/label/%E0%A4%A8%E0%A4%AF%E0%A4%BE%20%E0%A4%B8%E0%A4%BE%E0%A4%B2%202027/ /label/नया-साल-2027/ 301
+/search/label/%E0%A4%96%E0%A5%81%E0%A4%B6%E0%A4%B9%E0%A4%BE%E0%A4%B2%20%E0%A4%9C%E0%A5%80%E0%A4%B5%E0%A4%A8 /label/खुशहाल-जीवन/ 301
+/search/label/%E0%A4%96%E0%A5%81%E0%A4%B6%E0%A4%B9%E0%A4%BE%E0%A4%B2%20%E0%A4%9C%E0%A5%80%E0%A4%B5%E0%A4%A8/ /label/खुशहाल-जीवन/ 301
+/search/label/%E0%A4%85%E0%A4%9A%E0%A5%8D%E0%A4%9B%E0%A5%80%20%E0%A4%86%E0%A4%A6%E0%A4%A4%E0%A5%87%E0%A4%82 /label/अच्छी-आदतें/ 301
+/search/label/%E0%A4%85%E0%A4%9A%E0%A5%8D%E0%A4%9B%E0%A5%80%20%E0%A4%86%E0%A4%A6%E0%A4%A4%E0%A5%87%E0%A4%82/ /label/अच्छी-आदतें/ 301
+/search/label/%E0%A4%B8%E0%A4%AB%E0%A4%B2%E0%A4%A4%E0%A4%BE /label/सफलता/ 301
+/search/label/%E0%A4%B8%E0%A4%AB%E0%A4%B2%E0%A4%A4%E0%A4%BE/ /label/सफलता/ 301
+/search/label/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B0%E0%A4%A3%E0%A4%BE /label/प्रेरणा/ 301
+/search/label/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B0%E0%A4%A3%E0%A4%BE/ /label/प्रेरणा/ 301
 /search/label/Personal%20Finance /label/personal-finance/ 301
 /search/label/Personal%20Finance/ /label/personal-finance/ 301
 /search/label/8th%20Pay%20Commission /label/8th-pay-commission/ 301
